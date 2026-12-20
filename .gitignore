@@ -225,3 +225,5 @@ __marimo__/
 # Custom
 secretkeys.py
 model.pkl
+# Local MLflow tracking
+/.mlflow/
